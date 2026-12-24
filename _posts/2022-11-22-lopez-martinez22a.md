@@ -1,5 +1,5 @@
 ---
-title: Instability in clinical risk stratiﬁcation models using deep learning
+title: Instability in clinical risk stratification models using deep learning
 abstract: 'While it has been well known in the ML community that deep learning models
   suffer from instability, the consequences for healthcare deployments are under characterised.
   We study the stability of different model architectures trained on electronic health
@@ -15,7 +15,7 @@ publisher: PMLR
 issn: 2640-3498
 id: lopez-martinez22a
 month: 0
-tex_title: Instability in clinical risk stratiﬁcation models using deep learning
+tex_title: Instability in clinical risk stratification models using deep learning
 firstpage: 552
 lastpage: 565
 page: 552-565
